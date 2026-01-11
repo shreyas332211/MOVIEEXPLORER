@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Movie Explorer</h1>
+        <div class="search-container">
+            <input type="text" id="movie-name" placeholder="Search movies (e.g. Batman)..." />
+            <button id="search-btn">Search</button>
+        </div>
+        
+        <div class="filter-container">
+            <select id="sort-filter">
+                <option value="none">Sort By</option>
+                <option value="year">Year (Newest First)</option>
+                <option value="rating">Rating (Highest First)</option>
+            </select>
+        </div>
+
+        <div id="result-grid" class="result-grid"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
